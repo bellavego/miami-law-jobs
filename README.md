@@ -1,16 +1,16 @@
 # Miami Law Jobs
 
-**58 open roles at 25 employers** · updated December 21, 2026
+**59 open roles at 25 employers** · updated December 21, 2026
 
 Every open legal role in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (10), Quintairos Prieto (5), Lewis Brisbois (5), Cole Scott Kissane (5), Beacon Hill Staffing Group (via Beacon Hill Staffing) (4), Lennar (3), Gordon Rees (3), Greenberg Traurig (3)
+**Most openings right now:** Morgan and Morgan (10), Beacon Hill Staffing Group (via Beacon Hill Staffing) (5), Quintairos Prieto (5), Lewis Brisbois (5), Cole Scott Kissane (5), Lennar (3), Gordon Rees (3), Greenberg Traurig (3)
 
-**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
+**4 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
@@ -21,7 +21,8 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | *Members only* | Vice President, Transformation - Financial Crimes Risk | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | *Members only* | Associate (Litigation - Miami) | Miami | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
-| Rumberger Kirk | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| *Members only* | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| [Rumberger Kirk](https://www.bellavego.com/firms/rumberger-kirk?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-fa4b507?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Legal Assistant | Miami | 0-2 yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-legal-assistant-c59df1f?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
@@ -79,7 +80,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -120,6 +121,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Atlanta Law Jobs](../../../atlanta-law-jobs)
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs). Spotted a wrong tag? Open an issue.
