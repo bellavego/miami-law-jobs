@@ -1,6 +1,6 @@
 # Miami Law Jobs
 
-**50 open roles at 22 employers** · updated December 22, 2026
+**50 open roles at 22 employers** · updated December 23, 2026
 
 Every open legal role in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
