@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
@@ -18,9 +18,9 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Vice President, Transformation - Financial Crimes Risk | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
-| *Members only* | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
-| *Members only* | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| *Members only* | Vice President, Transformation - Financial Crimes Risk | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| *Members only* | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| *Members only* | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | Rumberger Kirk | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-fa4b507?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
