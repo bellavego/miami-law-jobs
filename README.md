@@ -1,14 +1,12 @@
 # Miami Law Jobs
 
-**50 open roles at 22 employers** · updated December 23, 2026
+**50 open roles at 22 employers** · updated December 24, 2026
 
 Every open legal role in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
 **Most openings right now:** Morgan and Morgan (10), Quintairos Prieto (5), Lewis Brisbois (5), Beacon Hill Staffing Group (via Beacon Hill Staffing) (4), Lennar (3), Gordon Rees (3), Greenberg Traurig (3), Hogan Lovells (2)
-
-**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -18,9 +16,9 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Vice President, Transformation - Financial Crimes Risk | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
-| *Members only* | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
-| *Members only* | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Vice President, Transformation - Financial Crimes Risk | Miami | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/morgan-stanley-vice-president-transformation-financial-crimes-risk-b5d17a8?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Commercial Litigation Paralegal | Miami | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-commercial-litigation-paralegal-d638aa4?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
+| Mastercard | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/mastercard-senior-counsel-digital-assets-product-commercialization-0c86373?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | Rumberger Kirk | Litigation Paralegal - Commercial | Miami | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) | Associate Attorney | Miami | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-fa4b507?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs) |
@@ -71,7 +69,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
