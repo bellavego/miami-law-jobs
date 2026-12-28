@@ -96,4 +96,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? Open an issue.
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/miami-law-jobs/issues/new).
