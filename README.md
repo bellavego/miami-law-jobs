@@ -8,7 +8,7 @@ Legal roles in Miami: law firm associates, paralegals, legal assistants and in-h
 2. A role is free for everyone once it is three days old.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**51 open postings from 24 employers on our board** (50 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.search)
+**51 open postings from 24 employers on our board** (50 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.search)
 
 **Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 7 postings state pay.
 
