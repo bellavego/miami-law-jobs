@@ -2,17 +2,27 @@
 
 Legal roles in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**How to open a role**
+**50 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 1 role on this list is newer than that, so the employer is hidden until the date shown. Members see it now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
-**51 open postings from 24 employers on our board** · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.search)
+**Newest free jobs**
+
+- [Legal Counsel, Enterprise Risk](https://www.bellavego.com/jobs/lennar-legal-counsel-enterprise-risk-1d21fcd?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Lennar · Miami, FL · posted Dec 23
+- [Vice President, Transformation - Financial Crimes Risk](https://www.bellavego.com/jobs/morgan-stanley-vice-president-transformation-financial-crimes-risk-b5d17a8?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Morgan Stanley · Miami, FL · posted Dec 21
+- [Senior Counsel, Digital Assets & Product Commercialization](https://www.bellavego.com/jobs/mastercard-senior-counsel-digital-assets-product-commercialization-0c86373?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Mastercard · Miami, FL · posted Dec 21
+- [Litigation Paralegal - Commercial](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Rumberger Kirk · Miami, FL · posted Dec 18
+- [Associate Attorney](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Quintairos Prieto · Miami, FL · posted Dec 17
+
+**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+**51 open postings from 24 employers on our board**.
 
 **Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 7 postings state pay.
 
-Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
 ## Open now
 
