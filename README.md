@@ -2,7 +2,7 @@
 
 Legal roles in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**50 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
+**50 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
 
 Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
