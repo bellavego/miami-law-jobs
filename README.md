@@ -2,19 +2,17 @@
 
 Legal roles in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**50 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
+**50 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
 - [Legal Counsel, Enterprise Risk](https://www.bellavego.com/jobs/lennar-legal-counsel-enterprise-risk-1d21fcd?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Lennar · Miami, FL · posted Dec 23
 - [Vice President, Transformation - Financial Crimes Risk](https://www.bellavego.com/jobs/morgan-stanley-vice-president-transformation-financial-crimes-risk-b5d17a8?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Morgan Stanley · Miami, FL · posted Dec 21
-- [Senior Counsel, Digital Assets & Product Commercialization](https://www.bellavego.com/jobs/mastercard-senior-counsel-digital-assets-product-commercialization-0c86373?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Mastercard · Miami, FL · posted Dec 21
+- [Senior Counsel, Digital Assets & Product Commercialization](https://www.bellavego.com/jobs/mastercard-senior-counsel-digital-assets-product-commercialization-0c86373?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Mastercard · Miami, FL · $185K-$296K a year · posted Dec 21
 - [Litigation Paralegal - Commercial](https://www.bellavego.com/jobs/rumberger-kirk-litigation-paralegal-commercial-06afca5?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Rumberger Kirk · Miami, FL · posted Dec 18
 - [Associate Attorney](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Quintairos Prieto · Miami, FL · posted Dec 17
-
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-new). Sign in with Google, no card.
 
 **Closest lists:** [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
@@ -22,7 +20,7 @@ Legal roles in Miami: law firm associates, paralegals, legal assistants and in-h
 
 **Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 8 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -108,4 +106,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/miami-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/miami-law-jobs/issues/new).
