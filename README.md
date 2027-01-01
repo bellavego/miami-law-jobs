@@ -77,7 +77,7 @@ Litigation is the largest group.
 
 **Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 8 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -88,7 +88,7 @@ Litigation is the largest group.
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.trial) with a Google account, no card.
