@@ -16,12 +16,6 @@ Legal roles in Miami: law firm associates, paralegals, legal assistants and in-h
 
 **Closest lists:** [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
-**50 open postings from 24 employers on our board**.
-
-**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 8 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | Beacon Hill Staffing Group | [Litigation Paralegal](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-59adb8a?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.role) | Miami, FL | 5+ yrs |  | Dec 28 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-59adb8a?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.apply) |
@@ -74,6 +68,14 @@ Legal roles in Miami: law firm associates, paralegals, legal assistants and in-h
 | [Quinn Emanuel](https://www.bellavego.com/firms/quinn-emanuel/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.firm) | [2028 Miami Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-miami-summer-associate-4364aaa?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.role) | Miami, FL | 2L |  | Nov 1 | [Apply](https://www.bellavego.com/jobs/quinn-emanuel-2028-miami-summer-associate-4364aaa?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.apply) |
 | [Hunton](https://www.bellavego.com/firms/hunton/1l-summer?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.firm) | [2027 1L Summer Associate - Miami](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-miami-d64c457?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.role) | Miami, FL | 1L | $235K | Oct 30 | [Apply](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-miami-d64c457?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.apply) |
 | [Armstrong Teasdale](https://www.bellavego.com/firms/armstrong-teasdale/1l-summer?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.firm) | [Summer Program - 1L Summer Associate (Miami)](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.role) | Miami, FL | 1L |  | Sep 24 | [Apply](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-summer-associate-miami-deb721e?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.apply) |
+
+## This list in numbers
+
+**50 open postings from 24 employers on our board**.
+
+**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Gordon Rees (3), Greenberg Traurig (3), Lennar (3), Quintairos Prieto (3). 8 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/miami-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
