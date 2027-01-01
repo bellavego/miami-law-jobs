@@ -1,8 +1,8 @@
 # Miami Law Jobs
 
-Legal roles in Miami: law firm associates, paralegals, legal assistants and in-house counsel.
+Attorney jobs, paralegal jobs and legal assistant jobs in Miami.
 
-**50 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
+**50 jobs free to read.** Updated January 1, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/miami?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -15,6 +15,8 @@ Legal roles in Miami: law firm associates, paralegals, legal assistants and in-h
 - [Associate Attorney](https://www.bellavego.com/jobs/quintairos-prieto-associate-attorney-2cf25af?utm_source=github&utm_medium=list&utm_campaign=miami-law-jobs&utm_content=miami-law-jobs.top-free) · Quintairos Prieto · Miami, FL · posted Dec 17
 
 **Closest lists:** [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+Litigation is the largest group.
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
